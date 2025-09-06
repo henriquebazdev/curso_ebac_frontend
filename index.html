@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML JS</title>
+    <link rel="stylesheet" href="main.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Bungee&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>Maior e Menor</h1>
+        <form id="form-numeros">
+            <input id="primeiro-numero" type="number" placeholder="Campo A" required>
+            <input id="segundo-numero" type="number" placeholder="Campo B" required>
+            <p class="error">
+                O número digitado é menor ou igual ao número do campo A!
+            </p>
+            <button id="btn-enviar" type="submit">Enviar</button>
+        </form>
+        <p class="message-sucess">
+            O <b>Campo A: 2</b> é maior que o <b>Campo B: 1</b>. Sucesso ao enviar o formulário!
+        </p>
+    </div>
+    <script src="main.js"></script>       
+</body>
+</html>
