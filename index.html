@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap EBAC | Formulário</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <style>
+        .formulario {
+            width: 50wh;
+            margin: 0 auto;
+        }
+
+        form div {
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="alert alert-success alert-dismissible fade show" role="alert">
+                Preencha todos dos dados do formulário corretamente!
+                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+            </div>
+        </div>
+    </div>
+        </div>
+        <div class="row">
+            <div class="col-md-8 formulario">
+                <h2 class="h1">Formulário</h2>
+                <form>
+                    <div>
+                        <label class="form-label" for="nome">Seu Nome:</label>
+                        <input class="form-control" id="nome" type="text" required>
+                    </div>
+                    <div>
+                        <label class="form-label" for="email">Seu E-mail:</label>
+                        <input class="form-control" id="email" type="email" required>
+                    </div>
+                    <button class="btn btn-success btn-sm" type="submit">Enviar</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
